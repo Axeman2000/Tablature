@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tab Library</title>
+<meta name="description" content="Guitar, bass and ukulele tabs you can hear, slow down, transpose and edit.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="vendor/fonts/familjen-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script defer src="vendor/alphatab/alphaTab.min.js"></script>
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#/">Tab Library</a>
+  <nav aria-label="Main"><a href="#/" data-nav="library">Tabs</a><a href="#/edit" data-nav="edit">Write a tab</a></nav>
+</header>
+<main id="main" tabindex="-1"></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>Turn on JavaScript to see and play the tabs.</noscript>
+</body>
+</html>

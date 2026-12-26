@@ -1,0 +1,20 @@
+\title "Four-Chord Roll"
+\subtitle "Thumb and three fingers, one per string"
+\tempo 70
+\track "Ukulele" {instrument acousticguitarnylon}
+\staff {score tabs}
+\tuning (A4 E4 C4 G4)
+\chord ("C" x x x x)
+\chord ("Am" x x x x)
+\chord ("F" x x x x)
+\chord ("G7" x x x x)
+\clef G2
+\ts (4 4) 0.4.8 {ch "C"} 0.3.8 0.2.8 3.1.8 0.4.8 0.3.8 0.2.8 3.1.8 |
+2.4.8 {ch "Am"} 0.3.8 0.2.8 0.1.8 2.4.8 0.3.8 0.2.8 0.1.8 |
+2.4.8 {ch "F"} 0.3.8 1.2.8 0.1.8 2.4.8 0.3.8 1.2.8 0.1.8 |
+0.4.8 {ch "G7"} 2.3.8 1.2.8 2.1.8 0.4.8 2.3.8 1.2.8 2.1.8 |
+0.4.8 {ch "C"} 0.3.8 0.2.8 3.1.8 0.4.8 0.3.8 0.2.8 3.1.8 |
+2.4.8 {ch "Am"} 0.3.8 0.2.8 0.1.8 2.4.8 0.3.8 0.2.8 0.1.8 |
+2.4.8 {ch "F"} 0.3.8 1.2.8 0.1.8 2.4.8 0.3.8 1.2.8 0.1.8 |
+0.4.8 {ch "G7"} 2.3.8 1.2.8 2.1.8 0.4.8 2.3.8 1.2.8 2.1.8 |
+3.1.1 {ch "C"}

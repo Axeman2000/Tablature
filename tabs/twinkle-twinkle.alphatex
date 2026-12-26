@@ -1,0 +1,22 @@
+\title "Twinkle, Twinkle, Little Star"
+\subtitle "Traditional, melody"
+\tempo 100
+\track "Ukulele" {instrument acousticguitarnylon}
+\staff {score tabs}
+\tuning (A4 E4 C4 G4)
+\chord ("C" x x x x)
+\chord ("F" x x x x)
+\chord ("G7" x x x x)
+\clef G2
+\ts (4 4) 0.3.4 {ch "C"} 0.3.4 3.2.4 3.2.4 |
+0.1.4 {ch "F"} 0.1.4 3.2.2 |
+1.2.4 {ch "F"} 1.2.4 0.2.4 0.2.4 |
+2.3.4 {ch "G7"} 2.3.4 0.3.2 |
+3.2.4 {ch "C"} 3.2.4 1.2.4 1.2.4 |
+0.2.4 {ch "C"} 0.2.4 2.3.2 |
+3.2.4 {ch "C"} 3.2.4 1.2.4 1.2.4 |
+0.2.4 {ch "C"} 0.2.4 2.3.2 |
+0.3.4 {ch "F"} 0.3.4 3.2.4 3.2.4 |
+0.1.4 {ch "F"} 0.1.4 3.2.2 |
+1.2.4 {ch "G7"} 1.2.4 0.2.4 0.2.4 |
+2.3.4 {ch "C"} 2.3.4 0.3.2

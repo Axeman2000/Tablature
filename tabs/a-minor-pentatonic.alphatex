@@ -1,0 +1,11 @@
+\title "A Minor Pentatonic"
+\subtitle "The first solo shape, at fret 5"
+\tempo 80
+\track "Guitar" {instrument acousticguitarsteel}
+\staff {score tabs}
+\tuning (E4 B3 G3 D3 A2 E2)
+\clef G2
+\ts (4 4) 5.6.8 8.6.8 5.5.8 7.5.8 5.4.8 7.4.8 5.3.8 7.3.8 |
+5.2.8 8.2.8 5.1.8 8.1.8 8.1.8 5.1.8 8.2.8 5.2.8 |
+7.3.8 5.3.8 7.4.8 5.4.8 7.5.8 5.5.8 8.6.8 5.6.8 |
+5.6.1

@@ -1,0 +1,28 @@
+\title "When the Saints Go Marching In"
+\subtitle "Traditional, melody on bass"
+\tempo 120
+\track "Bass" {instrument electricbassfinger}
+\staff {score tabs}
+\tuning (G2 D2 A1 E1)
+\chord ("G" x x x x)
+\chord ("D" x x x x)
+\chord ("D7" x x x x)
+\chord ("G7" x x x x)
+\chord ("C" x x x x)
+\clef F4
+\ts (4 4) \ac 3.4.4 2.3.4 3.3.4 |
+0.2.1 {ch "G"} |
+r.4 {ch "G"} 3.4.4 2.3.4 3.3.4 |
+0.2.1 {ch "G"} |
+r.4 {ch "G"} 3.4.4 2.3.4 3.3.4 |
+0.2.2 {ch "G"} 2.3.2 |
+3.4.2 {ch "G"} 2.3.2 |
+0.3.1 {ch "D"} |
+r.4 {ch "D7"} 2.3.4 2.3.4 0.3.4 |
+3.4.2 {d ch "G"} 3.4.4 |
+2.3.2 {ch "G7"} 0.2.4 0.2.4 |
+3.3.1 {ch "C"} |
+r.2 {ch "C"} 2.3.4 3.3.4 |
+0.2.2 {ch "G"} 2.3.2 |
+3.4.2 {ch "D7"} 0.3.2 |
+3.4.1 {ch "G"}
